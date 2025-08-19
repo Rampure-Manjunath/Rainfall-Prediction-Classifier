@@ -1,1 +1,1 @@
-Rainfall Prediction Classifier for the predicting rainfall in Australia's Melbourne Area using data from Australian Government's Bureau of Meteorology by generating model based on Random Forest Classifier and Logistic Regression.
+Rainfall Prediction Classifier for the predicting rainfall in Australia's Melbourne Area using data from Australian Government's Bureau of Meteorology by generating model based on Random Forest Classifier and Logistic Regression, and compare the performances of both the models.
